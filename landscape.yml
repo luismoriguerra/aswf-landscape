@@ -870,6 +870,11 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/weta-fx
       - subcategory:
+        name: Silver
+        items:
+          - item:
+            name: Acme Corp
+      - subcategory:
         name: General
         items:
           - item:
