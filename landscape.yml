@@ -1077,6 +1077,12 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/warner-bros.-pictures
       - subcategory:
+        name: Silver
+        items:
+          - item:
+            name: Acme Corp
+            description: Acme Corp is a company based in the United States.
+      - subcategory:
         name: Associate
         items:
           - item:
