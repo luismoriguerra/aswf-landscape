@@ -1156,6 +1156,13 @@ landscape:
             twitter: https://twitter.com/VFXSociety
             extra:
               linkedin_url: https://www.linkedin.com/company/visual-effects-society
+      - subcategory:
+        name: Silver Membership
+        items:
+          - item:
+            name: Emmi AI
+            homepage_url: https://emmi.ai/
+            logo: emmi-ai.svg
   - category:
     name: Dev Days 2024
     subcategories:
