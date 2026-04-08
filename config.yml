@@ -6,6 +6,8 @@ landscapeMemberClasses:
      category: General
    - name: Associate Membership
      category: Associate
+   - name: Silver Membership
+     category: Silver Membership
 project: a09410000182dD2AAI # Academy Software Foundation
 landscapeMemberCategory: ASWF Member Company
 landscapefile: landscape.yml
