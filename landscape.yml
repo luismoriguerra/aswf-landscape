@@ -1077,6 +1077,15 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/warner-bros.-pictures
       - subcategory:
+        name: Silver Membership
+        items:
+          - item:
+            name: Cloudchipr
+            homepage_url: https://cloudchipr.com/
+            logo: https://lf-master-organization-logos-prod.s3.us-east-2.amazonaws.com/cloudchipr.svg
+            extra:
+              country: United States
+      - subcategory:
         name: Associate
         items:
           - item:
