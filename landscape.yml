@@ -1156,6 +1156,16 @@ landscape:
             twitter: https://twitter.com/VFXSociety
             extra:
               linkedin_url: https://www.linkedin.com/company/visual-effects-society
+      - subcategory:
+        name: Silver
+        items:
+          - item:
+            name: Acme Corp
+            homepage_url: https://acme.com/
+            logo: acme_corp.svg
+            description: Acme Corp is a member company based in the United States.
+            organization:
+              name: Acme Corp
   - category:
     name: Dev Days 2024
     subcategories:
