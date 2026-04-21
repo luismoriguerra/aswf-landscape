@@ -1156,6 +1156,14 @@ landscape:
             twitter: https://twitter.com/VFXSociety
             extra:
               linkedin_url: https://www.linkedin.com/company/visual-effects-society
+      - subcategory:
+        name: Platinum Membership
+        items:
+          - item:
+            name: Walmart Inc.
+            homepage_url: https://walmart.com/
+            logo: https://lf-master-organization-logos-prod.s3.us-east-2.amazonaws.com/walmart-labs.svg
+            crunchbase: https://www.crunchbase.com/organization/walmart
   - category:
     name: Dev Days 2024
     subcategories:
