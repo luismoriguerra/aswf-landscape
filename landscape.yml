@@ -861,6 +861,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/disney-consumer-products-india
           - item:
+            name: Walmart Inc.
+            homepage_url: https://walmart.com/
+            logo: walmart-labs.svg
+            crunchbase: https://www.crunchbase.com/organization/walmart-labs
+            extra:
+              linkedin_url: https://www.linkedin.com/company/walmart
+          - item:
             name: Wētā FX Limited
             homepage_url: https://wetafx.co.nz/
             logo: weta_fx_limited.svg
