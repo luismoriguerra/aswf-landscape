@@ -1098,6 +1098,12 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/etc---entertainment-technology-center-usc
           - item:
+            name: EPCC, The University of Edinburgh
+            homepage_url: https://www.epcc.ed.ac.uk/
+            logo: epcc--edinburgh-university.svg
+            extra:
+              country: UK
+          - item:
             name: MovieLabs
             homepage_url: https://movielabs.com/
             logo: movielabs.svg
